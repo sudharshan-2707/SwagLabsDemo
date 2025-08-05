@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="BrowserSuite">
+	<parameter name="browser" value="edge"/>
+  <test name="EdgeTest">
+    <classes>
+      <class name="com.hcltech.testcase.UnitTestCase"/>
+    </classes>
+  </test>
+</suite>
